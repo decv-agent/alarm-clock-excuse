@@ -1,13 +1,13 @@
 """The Alarm Clock's Funniest Excuse entry.
 
 Writes the clock's one-line excuse to /output/entry.txt for the judge.
-The line is a daylight-saving debt joke: the clock collects its stolen
-hour at wake-up time, with interest.
+The line accuses the owner directly: rated two stars for being too loud
+at 6 a.m., the clock performs to its rating today.
 """
 
 LINE = (
-    "Daylight saving stole my hour in March. "
-    "Today I collected it at 7 a.m., with interest."
+    "You gave me two stars for 'too loud at 6 a.m.' "
+    "Today I performed to my rating."
 )
 
 
